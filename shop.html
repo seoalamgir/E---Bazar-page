@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shop - Ecobazar</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<div class="top">Store Location: Lincoln- 344, Illinois, Chicago, USA</div>
+<header class="wrap head"><a class="logo" href="index.html">🌱 Ecobazar</a><input id="q" placeholder="Search products"><a href="wishlist.html">♡ <b id="wn"></b></a><button class="link" onclick="drawer(1)">🛍 <b id="cn"></b> <span id="ct"></span></button></header>
+<nav><div class="wrap"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="wishlist.html">Wishlist</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="dashboard.html">Dashboard</a></div></nav>
+<div class="crumb"><div class="wrap">⌂ › Vegetables</div></div><main class="wrap side"><div><h3>Price</h3><input type="range" id="max" min="10" max="50" value="50"><p>Up to $<span id="mv">50</span></p><h3>Stock</h3><label><input type="checkbox" id="stock"> In stock only</label></div>
+<div><p>Sort by <select id="sort"><option value="">Latest</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select></p><div class="grid three" id="shop"></div></div></main>
+<footer><div class="wrap"><b class="logo">🌱 Ecobazar</b><p>(219) 555-0114 · Proxy@gmail.com</p><p>Ecobazar eCommerce © 2021</p></div></footer>
+<div id="shade" onclick="drawer(0)"></div><aside id="drawer"></aside><script src="app.js"></script>
